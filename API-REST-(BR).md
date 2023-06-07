@@ -42,7 +42,7 @@ Referências:
 
 ## MIT Rule Engine
 
-Una vez autenticado correctamente, tendrá acceso MIT Rule Engine, la cual te permitirá serializar los datos de sus usuarios para que sean registrados en Multiclinica. A través de esta herramienta, podrás "mapear" los datos de tus pacientes y enviarlos a nuestra plataforma. Estos datos serán utilizados para agilizar el proceso de registro y mantener actualizada la información de tus pacientes en Multiclínica.
+Uma vez autenticado com sucesso, você terá acesso ao MIT Rule Engine, que lhe permitirá serializar os dados dos seus usuários para que eles possam ser registrados na Multiclinica. Por meio dessa ferramenta, você poderá "mapear" os dados dos seus pacientes e enviá-los para a nossa plataforma. Esses dados serão utilizados para agilizar o processo de registro e manter as informações de seus pacientes atualizadas na Multiclinica.
 
 Referências:
 
