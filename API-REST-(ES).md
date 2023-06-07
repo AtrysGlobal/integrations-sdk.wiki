@@ -6,7 +6,7 @@
 
 Antes de comenzar a utilizar la API de integración, es necesario que tu cliente cumpla con los siguientes requisitos:
 
-1. **Llave pública encriptada**: Debes poseer una llave pública encriptada para asegurar la comunicación segura entre tu cliente y el servidor de autenticación. Esta llave le será entregada directamente y se aconseja su almacenamiento en entornos seguros.
+1. **Llave pública encriptada**: Debe poseer una llave pública encriptada para asegurar la comunicación segura entre tu cliente y el servidor de autenticación. Esta llave le será entregada directamente y se aconseja su almacenamiento en entornos seguros.
 
 > El formato de la llave debe contar con el siguiente formato:
 
@@ -14,7 +14,7 @@ Antes de comenzar a utilizar la API de integración, es necesario que tu cliente
 > -----BEGIN PUBLIC KEY-----[CONTENIDO_DE_SU_LLAVE_ENCRIPTADA]-----END PUBLIC KEY-----
 > ```
 
-2. **Identificador público de cliente**: Debes contar con un identificador único asociado a su cliente de integración.
+2. **Identificador público de cliente**: Debe contar con un identificador único asociado a su cliente de integración.
 
 3. **Identificador de clínica asignada**: Se requiere un identificador de clínica asignada específico para tu cliente, el cual se utilizará para vincular correctamente los datos y acciones realizadas en Multiclinica.
 
