@@ -14,7 +14,7 @@ Antes de comenzar a utilizar la API de integración, es necesario que tu cliente
 > -----BEGIN PUBLIC KEY-----[CONTENIDO_DE_SU_LLAVE_ENCRIPTADA]-----END PUBLIC KEY-----
 > ```
 
-2. **Identificador público de cliente**: Debes contar con un identificador público único que identifique de manera exclusiva a tu cliente de integración.
+2. **Identificador público de cliente**: Debes contar con un identificador único asociado a su cliente de integración.
 
 3. **Identificador de clínica asignada**: Se requiere un identificador de clínica asignada específico para tu cliente, el cual se utilizará para vincular correctamente los datos y acciones realizadas en Multiclinica.
 
