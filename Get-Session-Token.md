@@ -10,13 +10,13 @@ MIT Sessioner will allow you to obtain federated integration tokens through the 
 
 **Headers**:
 
-- Setup: Country configuration (e.g BR).
+- **Setup:** Country configuration (e.g BR).
 
 **Body**:
 
-- publicKey: **[ENCRYPTED CLIENT KEY]**.
-- setup: Country configuration (e.g BR).
-- clinicId: Unique ID of your assigned clinic. 
+- **publicKey:** **[ENCRYPTED CLIENT KEY]**.
+- **setup:** Country configuration (e.g BR).
+- **clinicId:** Assigned Clinic ID
 
 
 ## Example
