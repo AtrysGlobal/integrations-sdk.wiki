@@ -2,18 +2,53 @@
 
 ¡Bienvenido a la documentación de la API de integración de Multiclinica! Esta API le permitirá integrar sus servicios a nuestro sistema de atención clínica online con Multiclinica de manera sencilla y eficiente. A continuación, encontrará información detallada sobre cómo utilizar esta API para llevar a cabo diversas operaciones.
 
+# Requisitos del Cliente de Integración
+
+Antes de comenzar a utilizar la API de integración, es necesario que tu cliente cumpla con los siguientes requisitos:
+
+1. **Llave pública encriptada**: Debes poseer una llave pública encriptada para asegurar la comunicación segura entre tu cliente y el servidor de autenticación. Esta llave le será entregada directamente y se aconseja su almacenamiento en entornos seguros.
+
+> El formato de la llave debe contar con el siguiente formato:
+
+> ```text
+> -----BEGIN PUBLIC KEY-----[CONTENIDO_DE_SU_LLAVE_ENCRIPTADA]-----END PUBLIC KEY-----
+> ```
+
+2. **Identificador público de cliente**: Debes contar con un identificador público único que identifique de manera exclusiva a tu cliente de integración.
+
+3. **Identificador de clínica asignada**: Se requiere un identificador de clínica asignada específico para tu cliente, el cual se utilizará para vincular correctamente los datos y acciones realizadas en Multiclinica.
+
+4. **Código de país**: Es necesario contar con un código de país válido que corresponda a la ubicación de su clínica o sistema de atención.
+
+> Los códigos de país admitidos actualmente son:
+> - ES
+> - CL
+> - BR
+> - CO
+
 ## Autenticación
 
-Para comenzar a utilizar la API de integración, deberás autenticarse en nuestro servidor de autorización MIT Sessioner. La autenticación se realiza mediante un mecanismo basado en tokens. Para obtener un token de acceso válido, siga los siguientes pasos:
+Para comenzar a utilizar la API de integración, deberá autenticarse en nuestro servidor de autorización MIT Sessioner. La autenticación se realiza mediante un mecanismo basado en tokens. Para obtener un token de acceso válido, siga los siguientes pasos:
 
-1. Prepare sus credenciales de integración descritos en los requisitos.
-2. Realice una solicitud HTTP POST al punto de entrada de autenticación proporcionando tus credenciales.
+1. Prepare su llave encriptada y datos de integración descritos en la sección de requisitos.
+2. Realice una solicitud HTTP POST al punto de entrada de autenticación proporcionando sus credenciales.
 3. Si las credenciales son correctas, recibirá un token de acceso válido en la respuesta.
-4. Incluya este token en los encabezados de todas tus solicitudes a la API de Multiclinica como "Authorization: Bearer {tu_token}".
+4. Incluya este token en los encabezados de todas tus solicitudes a la API de Multiclínica como `"Authorization: Bearer {su_token}"`.
 
 ## MIT Rule Engine
 
-Una vez autenticado correctamente, tendrá acceso MIT Rule Engine, la cual te permitirá serializar los datos de sus usuarios para que sean registrados en Multiclinica. A través de esta herramienta, podrás "mapear" los datos de tus pacientes y enviarlos a nuestra plataforma. Estos datos serán utilizados para agilizar el proceso de registro y mantener actualizada la información de tus pacientes en Multiclinica.
+Una vez autenticado correctamente, tendrá acceso MIT Rule Engine, la cual te permitirá serializar los datos de sus usuarios para que sean registrados en Multiclinica. A través de esta herramienta, podrás "mapear" los datos de tus pacientes y enviarlos a nuestra plataforma. Estos datos serán utilizados para agilizar el proceso de registro y mantener actualizada la información de tus pacientes en Multiclínica.
+
+
+## Configuraciones de cabeceras HTTP
+
+En cuanto a la comunicación con la API Multiclínica deberá especificar (adicionalmente a la cabecera de autorización) las siguientes cabeceras en cada petición HTTP a la API:
+
+- **Setup:** Código de país asignado (ES,BR,CL o CO)
+- **locale:** Código de idioma (es_ES, pt_BR, es_CL o es_CO)
+- **Atrys-Product:** Con el valor explícito "SDK"
+
+Podrá encontrar ejemplos completos en los archivos de especificación.
 
 ## Obtener Tokens de Sesión
 
