@@ -27,7 +27,7 @@ Without proper consolidation, the medical appointment will not take place.
 - **id:** ID of the medical consultation previously booked.
 - **patientDetails:** Data complementary to consolidation (e.g. symptoms, description).
 
-**Example**:
+## Example
 
 ```bash
 curl -X POST \
