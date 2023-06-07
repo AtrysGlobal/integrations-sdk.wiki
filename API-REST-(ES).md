@@ -46,7 +46,7 @@ Una vez autenticado correctamente, tendrá acceso MIT Rule Engine, la cual te pe
 
 Referencias:
 
-- [Especificación de autenticación MIT](https://github.com/AtrysGlobal/integrations-sdk/wiki/Get-Session-Token).
+- [Especificación de Rule Engine](https://github.com/AtrysGlobal/integrations-sdk/wiki/Serialize-User-Data).
 
 ## Configuraciones de cabeceras HTTP
 
@@ -58,18 +58,30 @@ En cuanto a la comunicación con la API Multiclínica deberá especificar (adici
 
 Podrá encontrar ejemplos completos en los archivos de especificación.
 
-## Obtener Tokens de Sesión
+## Obtener Tokens de Sesión (Inicio de sesión)
 
 Una vez autenticado, podrás obtener tokens de sesión para tus usuarios registrados. Estos tokens serán necesarios para realizar acciones en nombre de los pacientes. Para obtener un token de sesión, deberá realizar una solicitud HTTP POST al punto de entrada correspondiente, proporcionando la información necesaria, como el ID del usuario y el ID de su clínica asignada. 
 
 Recibirá un token de sesión válido en la respuesta, el cual podrá incluir en solicitudes a realizar en nombre del paciente.
+
+Referencias:
+
+- [Especificación de Inicio de sesion para pacientes de integración](https://github.com/AtrysGlobal/integrations-sdk/wiki/Integration-Patient-Login).
 
 
 ## Reservar y Consolidar Consultas
 
 Con la API de Multiclinica, podrá reservar y consolidar consultas de atención médica en nombre de los pacientes. Esto te permitirá gestionar las citas y programar los horarios de atención de manera eficiente. Utilice los puntos de entrada adecuados para enviar los detalles de la consulta, como el ID del paciente, la fecha y hora de la cita, y cualquier otra información relevante.
 
+Referencias:
+
+- [Especificación de reserva de consulta inmediata](https://github.com/AtrysGlobal/integrations-sdk/wiki/Reserve-Immediate-Appointment).
+- [Especificación de consolidación de consulta inmediata](https://github.com/AtrysGlobal/integrations-sdk/wiki/Consolidate-Immediate-Appointment).
 
 ## Generar Links SSO
 
 Por último, a través de nuestra API, tendrás la posibilidad de generar enlaces SSO (Single Sign-On) para que sus usuarios puedan acceder fácilmente a Multiclinica sin necesidad de autenticarse nuevamente. Estos enlaces simplifican la experiencia de inicio de sesión y permiten una transición fluida entre su sistema y Multiclinica.
+
+Referencias:
+
+- [Especificación de generación de links SSO](https://github.com/AtrysGlobal/integrations-sdk/wiki/Generate-SSO-Link).
