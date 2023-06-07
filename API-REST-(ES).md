@@ -35,10 +35,18 @@ Para comenzar a utilizar la API de integración, deberá autenticarse en nuestro
 3. Si las credenciales son correctas, recibirá un token de acceso válido en la respuesta.
 4. Incluya este token en los encabezados de todas tus solicitudes a la API de Multiclínica como `"Authorization: Bearer {su_token}"`.
 
+Referencias:
+
+- [Especificación de autenticación MIT](https://github.com/AtrysGlobal/integrations-sdk/wiki/Get-Session-Token).
+
+
 ## MIT Rule Engine
 
 Una vez autenticado correctamente, tendrá acceso MIT Rule Engine, la cual te permitirá serializar los datos de sus usuarios para que sean registrados en Multiclinica. A través de esta herramienta, podrás "mapear" los datos de tus pacientes y enviarlos a nuestra plataforma. Estos datos serán utilizados para agilizar el proceso de registro y mantener actualizada la información de tus pacientes en Multiclínica.
 
+Referencias:
+
+- [Especificación de autenticación MIT](https://github.com/AtrysGlobal/integrations-sdk/wiki/Get-Session-Token).
 
 ## Configuraciones de cabeceras HTTP
 
