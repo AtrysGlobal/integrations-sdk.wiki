@@ -2,21 +2,24 @@
 
 ## Description
 
+You can obtain a login token to perform transactions on behalf of the patient.
+
 ## API Specs
 
 **POST** `https://<MULTICLINIC_API>/integrations/auth/login`
 
 **Headers**:
 
-- Setup: **_[COUNTRY_CODE]_**
-- locale: **_[LOCALE_CODE]_**
-- Atrys-Product: **_[ATRYS_PRODUCT]_**
-- Authorization: **_[MIT_ACCESS_TOKEN]_**
+- **Setup:** Country configuration (e.g: BR).
+- **locale:** Language code (e.g: pt_BR).
+- **Atrys-Product:** It is recommended to set this value to "SDK".
+- **Authorization:** Bearer token provided by sessioner.
 
 **Body**:
 
-- username: **_[PATIENT_USERNAME_REFERENCE]_**
-- clinicId: **_[AUTHENTICATED_CLINIC_ID]_**
+- **username:** Patient email or CPF.
+- **clinicId:** Assigned Clinic ID.
+
 ## Example
 
 ```bash
